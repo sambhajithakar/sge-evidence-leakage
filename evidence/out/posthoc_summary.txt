@@ -1,0 +1,22 @@
+F2: mean log10 shortfall R'=0.012 G=0.062 B=0.149; downgraded (all seeds) R'=0.474 G=0.909 B=0.920; cells where B shortfall > R' shortfall: 34/36; G > R': 35/36
+        short_Rprime  short_G  short_B  B_minus_Rp  G_minus_Rp
+gene                                                          
+BAP1           0.015    0.058    0.134       0.118       0.043
+BARD1         -0.005    0.050    0.079       0.085       0.055
+BRCA1          0.004    0.082    0.171       0.168       0.078
+BRCA2          0.022    0.051    0.220       0.199       0.030
+RAD51C        -0.003    0.036    0.104       0.107       0.039
+TP53          -0.008    0.056    0.121       0.129       0.065
+  B_minus_Rp: positive in 6/6 genes, sign p=0.0156, mean=0.134 (LR factor 1.36)
+  G_minus_Rp: positive in 6/6 genes, sign p=0.0156, mean=0.052 (LR factor 1.13)
+F1: mean log10 shortfall R'=0.008 G=0.205 B=0.491; downgraded (all seeds) R'=0.520 G=1.000 B=0.994; cells where B shortfall > R' shortfall: 36/36; G > R': 36/36
+        short_Rprime  short_G  short_B  B_minus_Rp  G_minus_Rp
+gene                                                          
+BAP1           0.020    0.124    0.463       0.443       0.104
+BARD1         -0.001    0.169    0.388       0.389       0.170
+BRCA1         -0.000    0.247    0.614       0.614       0.247
+BRCA2          0.023    0.182    0.486       0.463       0.160
+RAD51C         0.007    0.187    0.405       0.398       0.180
+TP53          -0.005    0.312    0.584       0.589       0.316
+  B_minus_Rp: positive in 6/6 genes, sign p=0.0156, mean=0.483 (LR factor 3.04)
+  G_minus_Rp: positive in 6/6 genes, sign p=0.0156, mean=0.196 (LR factor 1.57)

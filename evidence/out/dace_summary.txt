@@ -1,0 +1,32 @@
+Dace new-region variants (LoF/Neutral): 1627; LoF 59; splice>=0.2: 27 (LoF 10); AM missing 0
+[F2 primary (splice<0.2)] false-BP4 claimed (Findlay LoF, R') 0.475 vs realised (Dace new-region LoF, n=49) 0.886; ratio 1.87 | false-PP3 claimed 0.467 vs realised 0.340
+    S5 PP3 sup: realised LR on Dace new regions (mean over seeds) 2.646
+    S5 PP3 mod: realised LR on Dace new regions (mean over seeds) 6.637
+    S5 PP3 str: realised LR on Dace new regions (mean over seeds) 25.086
+    S5 BP4 sup: realised LR on Dace new regions (mean over seeds) 0.888
+    S5 BP4 mod: realised LR on Dace new regions (mean over seeds) 0.631
+    S5 BP4 str: realised LR on Dace new regions (mean over seeds) 0.156
+[F2 incl. splice] false-BP4 claimed (Findlay LoF, R') 0.475 vs realised (Dace new-region LoF, n=59) 0.905; ratio 1.91 | false-PP3 claimed 0.467 vs realised 0.342
+    S5 PP3 sup: realised LR on Dace new regions (mean over seeds) 2.392
+    S5 PP3 mod: realised LR on Dace new regions (mean over seeds) 5.718
+    S5 PP3 str: realised LR on Dace new regions (mean over seeds) 21.099
+    S5 BP4 sup: realised LR on Dace new regions (mean over seeds) 0.907
+    S5 BP4 mod: realised LR on Dace new regions (mean over seeds) 0.696
+    S5 BP4 str: realised LR on Dace new regions (mean over seeds) 0.290
+[F1 primary (splice<0.2)] false-BP4 claimed (Findlay LoF, R') 0.454 vs realised (Dace new-region LoF, n=49) 1.000; ratio 2.20 | false-PP3 claimed 0.455 vs realised 0.096
+    S5 PP3 sup: realised LR on Dace new regions (mean over seeds) 2.231
+    S5 PP3 mod: realised LR on Dace new regions (mean over seeds) 11.579
+    S5 PP3 str: realised LR on Dace new regions (mean over seeds) 31.343
+    S5 BP4 sup: realised LR on Dace new regions (mean over seeds) 1.000
+    S5 BP4 mod: realised LR on Dace new regions (mean over seeds) 0.921
+    S5 BP4 str: realised LR on Dace new regions (mean over seeds) 0.762
+[F1 incl. splice] false-BP4 claimed (Findlay LoF, R') 0.454 vs realised (Dace new-region LoF, n=59) 1.000; ratio 2.20 | false-PP3 claimed 0.455 vs realised 0.096
+    S5 PP3 sup: realised LR on Dace new regions (mean over seeds) 1.887
+    S5 PP3 mod: realised LR on Dace new regions (mean over seeds) 9.339
+    S5 PP3 str: realised LR on Dace new regions (mean over seeds) 26.361
+    S5 BP4 sup: realised LR on Dace new regions (mean over seeds) 1.000
+    S5 BP4 mod: realised LR on Dace new regions (mean over seeds) 0.937
+    S5 BP4 str: realised LR on Dace new regions (mean over seeds) 0.869
+[S1 AlphaMissense zero-shot] false-BP4 claimed (Findlay) 0.463 vs realised (Dace new LoF, n=49) 0.878; ratio 1.89
+[PRIMARY bootstrap, F2 seed 1] realised − claimed false-BP4 = 0.371, 95% CI 0.265 to 0.461
+[S1 difference-in-differences F2 − AlphaMissense] 95% CI -0.120 to 0.036, median -0.040

@@ -1,0 +1,54 @@
+ClinVar records 1007; unique variants 980; internally conflicting dropped 0
+BAP1: matched 16 (P/LP 8, B/LB 8); pre-SGE 0 (P/LP 0); SGE-ClinVar agreement 0.938
+BARD1: matched 13 (P/LP 1, B/LB 12); pre-SGE 1 (P/LP 1); SGE-ClinVar agreement 1.000
+BRCA1: matched 167 (P/LP 145, B/LB 22); pre-SGE 29 (P/LP 17); SGE-ClinVar agreement 0.988
+BRCA2: matched 116 (P/LP 75, B/LB 41); pre-SGE 37 (P/LP 13); SGE-ClinVar agreement 0.974
+RAD51C: matched 11 (P/LP 8, B/LB 3); pre-SGE 0 (P/LP 0); SGE-ClinVar agreement 1.000
+TP53: matched 192 (P/LP 176, B/LB 16); pre-SGE 48 (P/LP 46); SGE-ClinVar agreement 0.995
+AM zero-shot PP3 sup: clinical LR 2.817 (hits P/LP 399, B/LB 35; n 409/102)
+AM zero-shot PP3 mod: clinical LR 6.741 (hits P/LP 390, B/LB 14; n 409/102)
+AM zero-shot PP3 str: clinical LR 47.641 (hits P/LP 285, B/LB 1; n 409/102)
+AM zero-shot BP4 sup: clinical LR 0.263 (hits P/LP 105, B/LB 100; n 409/102)
+AM zero-shot BP4 mod: clinical LR 0.102 (hits P/LP 35, B/LB 87; n 409/102)
+AM zero-shot BP4 str: clinical LR 0.024 (hits P/LP 2, B/LB 24; n 401/94)
+=== F2 all: n P/LP=413, B/LB=102; mean clinical shortfall (R' vs B, log10) = 0.017; cells weaker on B: 0.667
+             LR_R   LR_Rp    LR_B  hit1_R  hit1_Rp  hit1_B  hit0_R  hit0_Rp  hit0_B  short
+dir level                                                                                 
+BP4 mod     0.094   0.097   0.211    34.2     35.4    81.0    91.2     91.4    95.0  0.338
+    str     0.040   0.041   0.069     6.8      7.2    11.8    40.2     41.0    38.4  0.229
+    sup     0.286   0.289   0.492   117.4    118.4   203.0   101.6    101.4   102.0  0.231
+PP3 mod     6.827   6.976   8.672   394.0    394.2   386.0    14.0     13.6    10.6 -0.095
+    str    20.309  18.550  97.848   341.6    341.6   269.4     3.8      4.2     0.4 -0.674
+    sup     2.559   2.619   2.216   406.2    405.8   404.2    39.0     38.0    44.8  0.072
+[PRIMARY] bootstrap 95% CI (seed 1, residue clusters): -0.121 to 0.116; seed-1 point -0.016
+  false BP4 (P/LP receiving any BP4), mean over seeds: R 117.4, R' 118.4, B 203.0 of 413; false PP3 (B/LB receiving any PP3): R 39.0, R' 38.0, B 44.8 of 102
+=== F2 preSGE: n P/LP=77, B/LB=38; mean clinical shortfall (R' vs B, log10) = 0.049; cells weaker on B: 0.600
+             LR_R   LR_Rp    LR_B  hit1_R  hit1_Rp  hit1_B  hit0_R  hit0_Rp  hit0_B  short
+dir level                                                                                 
+BP4 mod     0.057   0.059   0.166     3.6      3.8    12.0    35.4     35.4    36.8  0.453
+    str     0.053   0.057   0.059     1.0      1.2     1.0    12.2     12.0    11.0 -0.005
+    sup     0.244   0.252   0.450    18.4     19.0    34.4    38.0     38.0    38.0  0.253
+PP3 mod    10.211  10.716  18.897    74.8     75.0    74.6     3.2      3.0     1.6 -0.233
+    str    32.025  32.224  53.751    68.4     68.6    53.6     0.8      0.8     0.0 -0.276
+    sup     3.067   3.100   2.431    76.4     76.4    77.0    12.4     12.2    15.4  0.100
+  false BP4 (P/LP receiving any BP4), mean over seeds: R 18.4, R' 19.0, B 34.4 of 77; false PP3 (B/LB receiving any PP3): R 12.4, R' 12.2, B 15.4 of 38
+=== F1 all: n P/LP=413, B/LB=102; mean clinical shortfall (R' vs B, log10) = 0.601; cells weaker on B: 1.000
+             LR_R   LR_Rp   LR_B  hit1_R  hit1_Rp  hit1_B  hit0_R  hit0_Rp  hit0_B  short
+dir level                                                                                
+BP4 mod     0.138   0.136  0.553    41.4     40.6   167.6    74.6     74.4    74.8  0.610
+    str     0.036   0.035  0.386     2.8      2.8    37.6    22.2     21.2    22.4  1.066
+    sup     0.354   0.357  0.807   139.6    140.4   290.2    97.6     97.4    88.8  0.355
+PP3 mod     5.229   5.392  2.888   347.6    346.8   188.6    16.4     15.8    15.8  0.267
+    str    25.371  39.352  2.064   191.2    185.2    68.8     1.6      1.2     7.8  1.194
+    sup     2.249   2.234  1.721   396.8    396.4   320.8    43.4     43.6    45.8  0.113
+  false BP4 (P/LP receiving any BP4), mean over seeds: R 139.6, R' 140.4, B 290.2 of 413; false PP3 (B/LB receiving any PP3): R 43.4, R' 43.6, B 45.8 of 102
+=== F1 preSGE: n P/LP=77, B/LB=38; mean clinical shortfall (R' vs B, log10) = 0.575; cells weaker on B: 1.000
+             LR_R   LR_Rp   LR_B  hit1_R  hit1_Rp  hit1_B  hit0_R  hit0_Rp  hit0_B  short
+dir level                                                                                
+BP4 mod     0.096   0.104  0.490     4.8      5.2    28.0    27.0     26.8    28.4  0.674
+    str     0.080   0.112  0.562     0.4      0.8     4.6     4.6      4.4     3.6  0.693
+    sup     0.228   0.231  0.826    16.4     16.6    54.2    36.2     36.2    32.4  0.561
+PP3 mod     4.941   5.203  2.641    68.6     68.4    36.8     6.6      6.2     6.6  0.294
+    str    25.600  35.907  2.279    45.0     42.6    11.8     0.8      0.4     2.2  1.135
+    sup     2.495   2.562  2.058    75.0     75.0    63.6    14.6     14.2    15.0  0.095
+  false BP4 (P/LP receiving any BP4), mean over seeds: R 16.4, R' 16.6, B 54.2 of 77; false PP3 (B/LB receiving any PP3): R 14.6, R' 14.2, B 15.0 of 38

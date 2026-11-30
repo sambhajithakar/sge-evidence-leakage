@@ -1,0 +1,2 @@
+# Post-hoc control (added 2026-11-30 after seeing primary results; NOT pre-registered)
+Reason: thresholds are chosen as the most permissive value that just meets each LR cut-off on R predictions, so the claimed LR sits at the cut-off by construction. Re-evaluating on ANY new set of predictions would show some shortfall (winner's curse), even without leakage. Control: apply seed-s R thresholds to R predictions from an independent random split (seed s' = s mod 5 + 1). Leakage-attributable shortfall = shortfall(B or G) − shortfall(R'). Reported as post-hoc.
