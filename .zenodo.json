@@ -1,5 +1,5 @@
 {
-  "title": "sge-evidence-leakage: code and results for \"Residue-Level Leakage and Region Shift Overstate Clinical Evidence Strength of Variant Effect Predictors\"",
+  "title": "sge-evidence-leakage: code and results for \"Machine Learning Evaluation Bias: Residue-Level Leakage and Region Shift Overstate Clinical Variant Evidence Strength\"",
   "upload_type": "software",
   "description": "Code, pre-registered analysis plans and result tables for a study of how evaluation leakage and region shift change ACMG/AMP computational evidence strength (PP3/BP4) of supervised variant effect predictors, using saturation genome editing data for six hereditary cancer genes, ClinVar classifications and an independent BRCA1 data set. Code is MIT-licensed; plans and result tables are CC BY-NC-SA 4.0 (AlphaMissense-derived values). Input variant tables are not redistributed; see README.",
   "creators": [
@@ -8,5 +8,5 @@
   ],
   "license": "MIT",
   "keywords": ["variant effect prediction", "data leakage", "saturation genome editing", "ACMG/AMP", "PP3", "BP4", "machine learning", "benchmarking"],
-  "version": "1.0.0"
+  "version": "1.0.1"
 }

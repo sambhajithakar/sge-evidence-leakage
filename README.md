@@ -2,7 +2,7 @@
 
 Code, analysis plans and results for:
 
-Thakar SB, Ghorpade PN. *Residue-Level Leakage and Region Shift Overstate Clinical Evidence Strength of Variant Effect Predictors.* Manuscript submitted for publication, 2026.
+Thakar SB, Ghorpade PN. *Machine Learning Evaluation Bias: Residue-Level Leakage and Region Shift Overstate Clinical Variant Evidence Strength.* Manuscript submitted for publication, 2026.
 
 The study asks how the choice of cross-validation split changes the ACMG/AMP computational evidence strength (PP3/BP4 likelihood ratios) that supervised variant effect predictors appear to provide. It uses saturation genome editing (SGE) data for 16,698 missense substitutions in BAP1, BARD1, BRCA1, BRCA2, RAD51C and TP53, ClinVar classifications, and an independent BRCA1 SGE data set (Dace et al.).
 
